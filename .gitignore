@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# ChromaDB (local DB storage if persisted later)
+chroma/
+chromadb/
+
+# Model cache (optional but recommended)
+.cache/
+huggingface/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (if you extend frontend later)
+node_modules/

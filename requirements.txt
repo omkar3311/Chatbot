@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+groq
+
+sentence-transformers
+transformers
+torch
+
+chromadb
+
+scikit-learn
+numpy
